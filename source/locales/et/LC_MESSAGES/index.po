@@ -9,28 +9,28 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Overte e.V. Satzung 1.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-06-15 19:34+0200\n"
+"POT-Creation-Date: 2026-12-03 21:03+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.10.3\n"
+"Generated-By: Babel 2.18.0\n"
 
 #: ../../source/index.rst:4
 msgid "Contents:"
 msgstr ""
 
-#: ../../source/index.rst:2 220fcbd314934414b4895732e148f2ed
+#: ../../source/index.rst:2 37b534fa51df4319a8359143022b1ae3
 msgid "Overte e.V. Satzung"
 msgstr ""
 
-#: ../../source/index.rst:11 5a93277e6e864c5986403d6d06a22d75
+#: ../../source/index.rst:11 a143697778a94ebf87ad8f5ca9b8433e
 msgid "Erklärung von Begriffen"
 msgstr ""
 
-#: ../../source/index.rst:13 511f25d32c8b42428b93e139f8b9ad4f
+#: ../../source/index.rst:13 6677bb00d4514e7385084857e68c1338
 msgid ""
 "Freie Software, auch \"Open-Source Software\" genannt, im Sinn dieser "
 "Satzung sind Computerprogramme, die vom Urheber in nicht rückholbarer "
@@ -42,7 +42,7 @@ msgid ""
 "zum allgemeinen Wohl zugänglich zu machen."
 msgstr ""
 
-#: ../../source/index.rst:20 f7b01b92fda04261b631f9a3d3bdd7be
+#: ../../source/index.rst:20 fa805e2178f94a6b82fe1393ad597ff0
 msgid ""
 "Entwicklung freier Software im Sinn dieser Satzung umfasst die "
 "Erforschung und Ausarbeitung der theoretischen Grundlagen und Konzepte "
@@ -50,7 +50,7 @@ msgid ""
 "welche diese Konzepte und Grundlagen realisiert."
 msgstr ""
 
-#: ../../source/index.rst:23 2784dd2ccb474357a97d6388ca8ee76d
+#: ../../source/index.rst:23 b489312ec0604096ba99c9cba4945ac7
 msgid ""
 "Das \"Overte\" Software-Paket ist eine grafische Umgebung, die sowohl "
 "Infrastruktur für Programme als auch Anwenderprogramme inklusive Töne, "
@@ -59,62 +59,62 @@ msgid ""
 "Verfügung gestellt."
 msgstr ""
 
-#: ../../source/index.rst:27 f0762664991b4f439243696d39878503
+#: ../../source/index.rst:27 5d1b3d421f0a48c4b1068948a0102109
 msgid ""
 "Der Begriff \"Social-VR\" bezeichnet eine digitale dreidimensionale "
 "Umgebung in der Nutzer mit einander realitätsnahe Interagieren können."
 msgstr ""
 
-#: ../../source/index.rst:31 0e08c10227384d3b87ff7026cd8c1698
+#: ../../source/index.rst:31 bc200a2a7be747369c0272e27ce83132
 msgid "§ 1 Name, Sitz, Geschäftsjahr"
 msgstr ""
 
-#: ../../source/index.rst:34 7853a08f215a49609a681a512ad9414e
+#: ../../source/index.rst:34 85295d8812e243b9b885e8d837b8a711
 msgid "(1) Name, Eintragung"
 msgstr ""
 
-#: ../../source/index.rst:35 1e4cd35cb3a54eb691c5eb3c44b8101b
+#: ../../source/index.rst:35 b0591ecb371f4a198d9c5180d523f3a1
 msgid ""
 "Der Name des Vereins lautet „Overte“. Er soll in das Vereinsregister "
 "eingetragen werden. Nach der Eintragung führt er den Rechtsformzusatz "
 "„e.V.“ im Namen."
 msgstr ""
 
-#: ../../source/index.rst:39 b5180a7a9b4d45c788d83986eb062efc
+#: ../../source/index.rst:39 3e0e150173714f48a81ca847d94462d6
 msgid "(2) Geschäftsjahr"
 msgstr ""
 
-#: ../../source/index.rst:40 28922c3e71e2462fb30927daa5a4f69b
+#: ../../source/index.rst:40 2982b34fa98342caa46ae0291b48ceee
 msgid "Das Geschäftsjahr ist das Kalenderjahr."
 msgstr ""
 
-#: ../../source/index.rst:43 c6b6dbd545a44cfdbdfc9e8533de8cf5
+#: ../../source/index.rst:43 1ee8293797254d9f8216d7fc8b8424a5
 msgid "(3) Sitz"
 msgstr ""
 
-#: ../../source/index.rst:44 a40c4c1e6f8a41ebbc0f3dabed42e36e
+#: ../../source/index.rst:44 8114c3bf1b2948cba2bce19e3e2ee596
 msgid "Der Verein hat seinen Sitz in Paderborn."
 msgstr ""
 
-#: ../../source/index.rst:48 ef8c5dca856e41b39b82ac7e6df7f132
+#: ../../source/index.rst:48 f2258bbe6a2f4853b9e4eed193a69eaf
 msgid "§ 2 Zweck des Vereins, Gemeinnützigkeit"
 msgstr ""
 
-#: ../../source/index.rst:51 79041d9726ef433ab299398aa2079b88
+#: ../../source/index.rst:51 034172f59c1c4c028127761d1b85df81
 msgid "(1) Steuerbegünstigte Zwecke"
 msgstr ""
 
-#: ../../source/index.rst:52 9b306cb381614a89b5c64f8d32145fc8
+#: ../../source/index.rst:52 f89d65626e9e4acc8bb12c8661f18479
 msgid ""
 "Der Verein verfolgt ausschließlich und unmittelbar gemeinnützige Zwecke "
 "im Sinne des Abschnitts „Steuerbegünstigte Zwecke„ der Abgabenordnung."
 msgstr ""
 
-#: ../../source/index.rst:56 b3e9d567597e4b618ea3f7e941f3649e
+#: ../../source/index.rst:56 f021c68668ec478e90d61f887437ce31
 msgid "(2) Konkreter Förderzweck"
 msgstr ""
 
-#: ../../source/index.rst:57 9a9ec6155be1433bac5813d733e024c8
+#: ../../source/index.rst:57 4fb37868a0984d7da484d70184d5e228
 msgid ""
 "Zweck des Vereins ist die Förderung und Verbreitung freier Social-VR-"
 "Software im Sinne Freier Software unter besonderer Berücksichtigung des "
@@ -123,31 +123,31 @@ msgid ""
 "Wissenschaft und Forschung zu unterstützen."
 msgstr ""
 
-#: ../../source/index.rst:62 91e030bf64e244208e9dd635861aa695
+#: ../../source/index.rst:62 e85603dc76554311a24ef7459bdc3490
 msgid "(3) Maßnahmen"
 msgstr ""
 
-#: ../../source/index.rst:63 cf844f9d4b3341de966388fe0a435404
+#: ../../source/index.rst:63 7325584eb0a04f1b9711fc93bf7e3db6
 msgid "Der Satzungszweck wird verwirklicht insbesondere durch:"
 msgstr ""
 
-#: ../../source/index.rst:65 c20d6cbf0e0349ab896f1d22bc7664c8
+#: ../../source/index.rst:65 60ef262cc2aa4d9e8de35e7c51205aad
 msgid ""
 "die Förderung der Bildung, des Meinungsaustauschs und der Zusammenarbeit "
 "von Anwendern, Entwicklern und Forschern"
 msgstr ""
 
-#: ../../source/index.rst:67 a7c4064da78a455290b38e66ce7930be
+#: ../../source/index.rst:67 ca0fd49eface4dc5823b05eec8017135
 msgid ""
 "Forschung und Diskussion über die Auswirkungen freier Social-VR-Software "
 "und den Gedanken Freier Software auf Gesellschaft und Wissenschaft"
 msgstr ""
 
-#: ../../source/index.rst:70 cc828f1d9d9a4c0480a710ef98e18acd
+#: ../../source/index.rst:70 237280133a394e6a8fb3b83e74741fa4
 msgid "die Weiterentwicklung und Forschung an freier Social-VR-Software"
 msgstr ""
 
-#: ../../source/index.rst:72 01cda2eaa3974ea183d819a7fb3aee99
+#: ../../source/index.rst:72 e5e04ce377094cc2970e2c8c1eec2569
 msgid ""
 "die Bereitstellung freier Social-VR-Software, unterstützende Bilder, "
 "Töne, 3D-Modelle, Daten und Dokumentation sowie Förderung deren "
@@ -155,7 +155,7 @@ msgid ""
 " darüber"
 msgstr ""
 
-#: ../../source/index.rst:75 9be25e6a344843c5b03574ab12193c69
+#: ../../source/index.rst:75 091eab1e346441a5944d0526dbd78b50
 msgid ""
 "Beiträge zur sachkundigen Information der Öffentlichkeit im "
 "Tätigkeitsbereich des Vereins und Teilnahme an Messen und Kongressen um "
@@ -163,17 +163,17 @@ msgid ""
 "machen."
 msgstr ""
 
-#: ../../source/index.rst:78 cf00d088bf84415695283f695dccacd8
+#: ../../source/index.rst:78 a9d0df6dfb9f48aba5335fb4b9a6434f
 msgid ""
 "Beratung und Unterstützung von Bildungseinrichtungen bei der "
 "Implementierung freier Social-VR-Software"
 msgstr ""
 
-#: ../../source/index.rst:81 fddc95729e8e47dfa4c22852be69d0de
+#: ../../source/index.rst:81 e261991f20b54983b19286c6496b8c16
 msgid "(4) Gemeinnützigkeit"
 msgstr ""
 
-#: ../../source/index.rst:82 4c5c82ccdfac492da21c9ec36533167a
+#: ../../source/index.rst:82 a7c64f34f9a84ed1aa39859ff40922bf
 msgid ""
 "Der Verein ist selbstlos tätig; er verfolgt nicht in erster Linie "
 "eigenwirtschaftliche Zwecke. Mittel des Vereins dürfen nur für die "
@@ -183,29 +183,29 @@ msgid ""
 "Vergütungen begünstigt werden."
 msgstr ""
 
-#: ../../source/index.rst:89 5da66f2d9ecd488ba54bfa014f95e8c2
+#: ../../source/index.rst:89 201c2fef3ecd4b659f2613fc22a7e55c
 msgid "§ 3 Erwerb der Mitgliedschaft, Mitgliedsbeiträge"
 msgstr ""
 
-#: ../../source/index.rst:92 aef0051c5d874153b7ca1727470c0fa7
+#: ../../source/index.rst:92 d1d5616fa8a042448330373f9834f59e
 msgid "(1) Art der Mitglieder"
 msgstr ""
 
-#: ../../source/index.rst:93 dd9aee027cd84347a8717da8a086360f
+#: ../../source/index.rst:93 def027328dab477c9f08b8e1c98d9746
 msgid ""
 "Mitglied des Vereins kann jede natürliche Person oder juristische Person "
 "werden. Juristische Personen benennen eine natürliche Person als "
 "Vertreter zur Ausübung der verbleibenden Rechte und Pflichten."
 msgstr ""
 
-#: ../../source/index.rst:96 793df3b2cf21495cbf7c6a795ba84848
+#: ../../source/index.rst:96 a7b968627d454fc588d87a7e5686a00f
 msgid ""
 "Ehrenmitglieder werden von der Mitgliederversammlung benannt. Sie sind "
 "von der Beitragspflicht befreit. In der Mitgliederversammlung haben diese"
 " eine Stimme."
 msgstr ""
 
-#: ../../source/index.rst:99 bbb5d8ce0f544b3a943667e77098805b
+#: ../../source/index.rst:99 98996050895644e98b1fab8e5bb3adfe
 msgid ""
 "Fördernde Mitglieder sind natürliche und juristische Personen, die den "
 "Vereinszweck und die Vereinsziele insbesondere durch einen finanziellen "
@@ -213,7 +213,7 @@ msgid ""
 "Mitgliederversammlung, ohne damit ein Stimmrecht zu erwerben."
 msgstr ""
 
-#: ../../source/index.rst:103 635b28430a63426c86becb9ce802f8e9
+#: ../../source/index.rst:103 739c961d0d9f4cd1872b99dd4e010706
 msgid ""
 "Pseudonyme Mitglieder sind Mitglieder deren reale Identität nur dem "
 "Vorstand bekannt sind. Der Vorstand verpflichtet sich ihre reale "
@@ -222,21 +222,21 @@ msgid ""
 "Umstände beinhalten"
 msgstr ""
 
-#: ../../source/index.rst:107 ec4c1abb10ef4a7ca947ae5363207b73
+#: ../../source/index.rst:107 c10bf403808e4308a22c9c1a7660d5f1
 msgid ""
 "bekannte negative Haltung des Arbeitgebers zur dem Verein oder seinen "
 "Zielen;"
 msgstr ""
 
-#: ../../source/index.rst:108 f81be4005e544e4eac4463247032340e
+#: ../../source/index.rst:108 78b9d47cb2ce4063bfd11c9ed3e6be5b
 msgid "Furcht vor Verfolgung."
 msgstr ""
 
-#: ../../source/index.rst:111 1b97145d93b041edacbb3c306bb37602
+#: ../../source/index.rst:111 93b657cb44d145a1af8cbbe626c6fa4b
 msgid "(2) Erwerb"
 msgstr ""
 
-#: ../../source/index.rst:112 5bdfa4c438014683b81ac54105b2eb7f
+#: ../../source/index.rst:112 86895cf99318465ba20cd07e37aca17b
 msgid ""
 "Der Antrag auf Mitgliedschaft ist schriftlich oder per E-Mail an den "
 "Vorstand zu stellen. Der Vorstand entscheidet über die Aufnahme nach "
@@ -247,62 +247,73 @@ msgid ""
 "Mitgliederversammlung."
 msgstr ""
 
-#: ../../source/index.rst:118 14bd80b9ee64431f926f03c90e2bc54b
+#: ../../source/index.rst:118 1deb41a2c1674b32b91b7e6dbaf4d7d1
 msgid "(3) Beiträge"
 msgstr ""
 
-#: ../../source/index.rst:119 f0905a0fdc7c4d9b878b9183563b50ba
+#: ../../source/index.rst:119 a420d3bbc6c141d599add3ab988ddde8
 msgid ""
 "Mitglieder bezahlen einen Jahresbeitrag. Über die Höhe und Fälligkeit des"
 " Beitrags beschließt die Mitgliederversammlung."
 msgstr ""
 
-#: ../../source/index.rst:123 d794189ffefa4f73ad90ee3d8b032053
+#: ../../source/index.rst:122 1fead97695b04e249897302404513760
+msgid "(3.1) Nichtzahlung von Beiträgen"
+msgstr ""
+
+#: ../../source/index.rst:123 c5964a2ecfea450e80318f653acac410
+msgid ""
+"Bei Beitragsrückstand ruhen die Rechte eines Mitgliedes bis der Rückstand"
+" für das laufende Jahr beglichen wurde. Rückständige Beiträge werden "
+"nicht eingetrieben."
+msgstr ""
+
+#: ../../source/index.rst:128 bf2056c1a2f44d708d85cb1fc87e5a2d
 msgid "§ 4 Beendigung der Mitgliedschaft"
 msgstr ""
 
-#: ../../source/index.rst:126 4d2ac1f580184ed48548530ba287d320
+#: ../../source/index.rst:131 25869043670647df82816ae45409053f
 msgid "(1) Grund"
 msgstr ""
 
-#: ../../source/index.rst:127 192cb0b0c4894461b35eba0cc85edb64
+#: ../../source/index.rst:132 29bb56be83764ea6b537a8430e913bbc
 msgid "Die Mitgliedschaft endet"
 msgstr ""
 
-#: ../../source/index.rst:129 94bc6b9e6de74bba8507a99ebe1e4dfd
+#: ../../source/index.rst:134 207e9b9cbde943e29e66de828c051910
 msgid ""
 "bei natürlichen Personen durch deren Tod oder Verlust der "
 "Geschäftsfähigkeit;"
 msgstr ""
 
-#: ../../source/index.rst:130 f6b4715275e749afb99b6dcd847f7544
+#: ../../source/index.rst:135 a8de4ee16f8543aea139a0208b5a735a
 msgid "bei juristischen Personen durch Verlust der Rechtsfähigkeit;"
 msgstr ""
 
-#: ../../source/index.rst:131 43c98be21ceb4e6da5c9c9902e465b22
+#: ../../source/index.rst:136 807e307ef0d3480b9559a5806d0b1358
 msgid "durch Austritt;"
 msgstr ""
 
-#: ../../source/index.rst:132 95776c5c8d3d47faab4cc1eb343058cf
+#: ../../source/index.rst:137 fb98357444174f50b47bab625f959e5d
 msgid "durch Ausschluss."
 msgstr ""
 
-#: ../../source/index.rst:135 16c431bb55d643b691d99b53bd0a5695
+#: ../../source/index.rst:140 ccedf9fc9b6348d6bbb7e088a1f321d4
 msgid "(2) Austritt"
 msgstr ""
 
-#: ../../source/index.rst:136 b4b29749457649b2b6757805c028542d
+#: ../../source/index.rst:141 589d162d5d7f43be9e6208dab7859c5a
 msgid ""
 "Der Austritt eines Mitgliedes erfolgt durch schriftliche Erklärung oder "
 "per E-Mail gegenüber dem Vorstand. Der Austritt ist nur mit einer Frist "
 "von einem Monat zum 31.12. eines Geschäftsjahrs zulässig."
 msgstr ""
 
-#: ../../source/index.rst:140 48f029125c434e25819fa23d2827a0cf
+#: ../../source/index.rst:145 0dcb63e5222f4bff92c9bc855dd48894
 msgid "(3) Ausschluss"
 msgstr ""
 
-#: ../../source/index.rst:141 5d7f7f1043944c6398d71e21edaa0179
+#: ../../source/index.rst:146 763fe2bec0794d46b6d59762a670ca27
 msgid ""
 "Ein Mitglied kann durch Beschluss des Vorstands mit sofortiger Wirkung "
 "aus wichtigem Grund aus dem Verein ausgeschlossen werden, wenn ein "
@@ -310,29 +321,29 @@ msgid ""
 "seine Mitglieder unzumutbar erscheinen lässt."
 msgstr ""
 
-#: ../../source/index.rst:144 55deff3152244ad09071adf837131051
+#: ../../source/index.rst:149 25ba9e9e5f1f425ab2cf501daad09a91
 msgid ""
 "Ein solcher wichtiger Grund liegt insbesondere dann vor, wenn das "
 "Mitglied trotz Mahnung länger als sechs Monate mit seiner Beitragszahlung"
 " im Rückstand ist oder den Vereinsinteressen grob zuwider gehandelt hat."
 msgstr ""
 
-#: ../../source/index.rst:147 6698e972c296496dbd39e9f6556dcffc
+#: ../../source/index.rst:152 72f6a1b733064a43949465eb908d64fa
 msgid "Dem Mitglied ist vor seinem Ausschluss Gelegenheit zur Anhörung zu geben."
 msgstr ""
 
-#: ../../source/index.rst:149 bc1972f919da478f9044ade1e80d2a16
+#: ../../source/index.rst:154 fd8c29214dd3488ab430369781541331
 msgid ""
 "Das Mitglied kann gegen den Ausschluss die nächste ordentliche "
 "Mitgliederversammlung nach dem Zugang der Ausschlusserklärung anrufen, "
 "die dann abschließend entscheidet."
 msgstr ""
 
-#: ../../source/index.rst:152 e6212ca3fde1421b92fce4df8999afe3
+#: ../../source/index.rst:157 d43b1d3d962940bd9c96838282e28933
 msgid "(4) Pflichten der Mitglieder"
 msgstr ""
 
-#: ../../source/index.rst:153 085b7679ba4844469ed1323456e71c25
+#: ../../source/index.rst:158 816c3d45946b4e808eb4c3b34bb06ae7
 msgid ""
 "Mit dem Antrag auf Mitgliedschaft erkennen die Mitglieder den Inhalt der "
 "Satzung und der sonstigen Vereinsordnungen an. Die Mitglieder sind "
@@ -340,7 +351,7 @@ msgid ""
 "die Beschlüsse und Anordnungen der Vereinsorgane zu befolgen."
 msgstr ""
 
-#: ../../source/index.rst:157 088ac845a7104dcca034fcb7755fe9cb
+#: ../../source/index.rst:162 0dc2d8598d0e4de1b620e89bbca3fe5b
 msgid ""
 "Die Mitglieder sind verpflichtet, dem Vorstand eine ladungsfähige "
 "postalische Anschrift sowie eine E-Mail-Adresse mitzuteilen und den "
@@ -348,147 +359,152 @@ msgid ""
 "unverzüglich zu informieren."
 msgstr ""
 
-#: ../../source/index.rst:162 cfa0604b62db4fe89fba9fbe1da85b13
+#: ../../source/index.rst:167 7aa6e02cc2234f229ebe59249ee0b28c
 msgid "§ 5 Die Organe des Vereins"
 msgstr ""
 
-#: ../../source/index.rst:163 4ab77d71d8e14c75a0de30fe76d2a418
+#: ../../source/index.rst:168 17d014c8698846f3acebfc7d43d37cf2
 msgid "Die Organe des Vereins sind"
 msgstr ""
 
-#: ../../source/index.rst:165 87a6e379966843ee9087fe4406d6520c
+#: ../../source/index.rst:170 bb06773d9b974c57b56a2c1f983ec16d
 msgid "die Mitgliederversammlung sowie"
 msgstr ""
 
-#: ../../source/index.rst:166 43d8da8b82474c509d1a92c9dd0ca2ae
+#: ../../source/index.rst:171 ee9fa20b8300476185a73cb20e417135
 msgid "der Vorstand."
 msgstr ""
 
-#: ../../source/index.rst:170 53ff6d300eb144dbb05bc65671a0920d
+#: ../../source/index.rst:175 cebcedc94846433b9d3d8fb5c90af27f
 msgid "§ 6 Der Vorstand"
 msgstr ""
 
-#: ../../source/index.rst:173 71d42a90b0d24c2aaea99ce636727f4f
+#: ../../source/index.rst:178 42bb3605cbea4b2797786afa22866f6d
 msgid "(1) Anzahl der Vorstandsmitglieder"
 msgstr ""
 
-#: ../../source/index.rst:174 0ed75a6edd504515900d8c8cb40f3f2e
+#: ../../source/index.rst:179 e5dd19caa12540adbb36b09aed7cff13
 msgid ""
 "Der Vorstand besteht aus mindestens 3 und maximal 7 Personen, ihm können "
 "nur natürliche Personen angehören."
 msgstr ""
 
-#: ../../source/index.rst:176 3f9caca6caf54277a32d77785100eb75
+#: ../../source/index.rst:181 9eeb87743d79467fb2f6e9646212c3c8
 msgid ""
 "Der Vorstand wählt aus seiner Mitte einen Vorsitzenden und zwei "
 "Stellvertreter. Einer der Stellvertreter ist der Schatzmeister."
 msgstr ""
 
-#: ../../source/index.rst:179 09cd2a76431f41dba18bca7ebc04f7ec
+#: ../../source/index.rst:184 a64ad96fbcc94094a2499b4b09546cef
 msgid "(2) Vertretungsberechtigung"
 msgstr ""
 
-#: ../../source/index.rst:180 8a71a7d0fe7541908c5f8f9b74b599d0
+#: ../../source/index.rst:185 254e7d1f66d84a19bfe7e5444af707c4
 msgid ""
 "Vertretungsberechtigt ist je ein Vorstandsmitglied. Durch Beschluss der "
 "Mitgliederversammlung können Vorstandsmitglieder von den Beschränkungen "
 "des § 181 BGB befreit werden."
 msgstr ""
 
-#: ../../source/index.rst:184 7982ba29c225468d897f93844af678f2
+#: ../../source/index.rst:189 fc54060cbc204900824d954bdb82b1a5
 msgid "(3) Aufgaben"
 msgstr ""
 
-#: ../../source/index.rst:185 f2c8a3bc40954ea895e8122845131ad9
+#: ../../source/index.rst:190 72cd56b6f1f143db80147673b9d1ca32
 msgid ""
 "Der Vorstand führt die Geschäfte und vertritt den Verein in sämtlichen "
 "Angelegenheiten gerichtlich und außergerichtlich, soweit diese nicht "
 "eines Beschlusses der Mitgliederversammlung bedürfen."
 msgstr ""
 
-#: ../../source/index.rst:188 2d9bfb850b0c43fab840385b658566e8
+#: ../../source/index.rst:193 544d5e3111374172bc293c124c15e71d
 msgid "Darüber hinaus hat er insbesondere folgende Aufgaben:"
 msgstr ""
 
-#: ../../source/index.rst:190 d587f61458ae41a8b82f4b55e91b39de
+#: ../../source/index.rst:195 0ed34aa19d6b41db83612295e7b6a204
 msgid ""
 "Vorbereitung und Einberufung der Mitgliederversammlung; Aufstellung der "
 "Tagesordnung;"
 msgstr ""
 
-#: ../../source/index.rst:191 6a8648b2017046eface82f07e35cfe54
+#: ../../source/index.rst:196 c8e1d5b8d8824b72975a1cedfbce0dd1
 msgid "Ausführung der Beschlüsse der Mitgliederversammlung;"
 msgstr ""
 
-#: ../../source/index.rst:192 14d3b43699844d218549a3544baf621b
+#: ../../source/index.rst:197 ced4aced7e1044568ad94e271accd69d
 msgid "Führen der Bücher;"
 msgstr ""
 
-#: ../../source/index.rst:193 7f5b745e842f40cbb2e9d9417a464405
+#: ../../source/index.rst:198 17a97e5bafbb4f789d88f9b35064c96c
 msgid ""
 "Erstellung des Haushaltsplans, des Jahresabschlusses und des "
 "Jahresberichtes;"
 msgstr ""
 
-#: ../../source/index.rst:194 993f5c9430f24e18bea393ee1a50c96a
+#: ../../source/index.rst:199 4054f06bbc754195b1ac03ca05f3f434
 msgid "Abschluss u. Kündigung von Dienst- u. Arbeitsverträgen;"
 msgstr ""
 
-#: ../../source/index.rst:195 a2d39f91d5bc465c902d72cb0d27cc43
+#: ../../source/index.rst:200 72591588e668471b849171ee2d3802ec
 msgid "Ausübung des Weisungsrechtes gegenüber Mitarbeitern;"
 msgstr ""
 
-#: ../../source/index.rst:196 296eee5db84448c2a5f0e19a6a25b16c
+#: ../../source/index.rst:201 70cf91b8efd04caf94f49c5eaeeb4173
 msgid "Beschlussfassung über die Aufnahme und den Ausschluss von Mitgliedern;"
 msgstr ""
 
-#: ../../source/index.rst:197 0635492e38414faeb4f662058459533f
+#: ../../source/index.rst:202 9aa8eb57f90845b385e563db457351d8
 msgid ""
 "Der Vorstand kann Satzungsänderungen beschließen, die durch das "
 "Vereinsregister oder die Finanzbehörde verlangt wurden."
 msgstr ""
 
-#: ../../source/index.rst:200 5391510f4d1c47aaac706ac44f332f98
+#: ../../source/index.rst:205 65d959cc70294fa2aca1e716edd64cf0
 msgid "Im Innenverhältnis gilt: Der Vorstand darf nicht:"
 msgstr ""
 
-#: ../../source/index.rst:203 895f8ca9dc9c44de837c7d6cd3b24c3a
+#: ../../source/index.rst:208 679bf3a4cd3b48d0a53209a7f5e72753
 msgid "über den An- und Verkauf sowie die Belastung von Grundbesitz,"
 msgstr ""
 
-#: ../../source/index.rst:204 f93241023b754b51a0da9485bda0751b
+#: ../../source/index.rst:209 b19123e7faa545a183af2793b94c3c56
 msgid "die finanzielle Beteiligung an Gesellschaften sowie"
 msgstr ""
 
-#: ../../source/index.rst:205 308bac66bd8b4c218c4a220cf03c5b7e
+#: ../../source/index.rst:210 4af6682e387d45b5b3ce88955bf9c40d
 msgid ""
 "die Aufnahme von Darlehen ab EURO 10.000,-, entscheiden. Dies bleibt der "
 "Mitgliederversammlung vorbehalten."
 msgstr ""
 
-#: ../../source/index.rst:209 4c61afe9a4634487a1ceb124d0cf276a
+#: ../../source/index.rst:214 a14eb68bd9a5420aab3859fbb0ed41b4
 msgid "(4) Wahl"
 msgstr ""
 
-#: ../../source/index.rst:210 3fea1ce72b6d4358a133f53ed484f2cb
+#: ../../source/index.rst:215 ac8646d8e04545f49b41789fc9a81bd8
+#, python-format
 msgid ""
 "Die Vorstandsmitglieder werden von der Mitgliederversammlung für die "
 "Dauer von einem Jahr gewählt. Wählbar sind nur Vereinsmitglieder. "
 "Wiederwahl ist möglich. Die Vorstandsmitglieder werden von der "
 "Mitgliederversammlung pro zu besetzendem Sitz im gesonderten Wahlgang "
-"bestimmt. In jedem Wahlgang geben die Mitglieder eine Stimme pro "
+"bestimmt. Das genutzte Wahlverfahren wird auch als Zustimmungswahl "
+"bezeichnet: In jedem Wahlgang geben die Mitglieder eine Stimme pro "
 "Kandidaten ab. Ist die minimale Anzahl an Vorstandsmitgliedern gewählt, "
 "kann in jedem folgenden Wahlgang auch dafür gestimmt werden das der Sitz "
-"frei bleibt."
+"frei bleibt. Bei Stimmengleichheit werden alle betroffenen Kandidaten "
+"gewählt, sofern ihre Anzahl höchstens der Zahl der noch verfügbaren Sitze"
+" im Vorstand entspricht und die Zahl der Stimmen mindestens 75 % der Zahl"
+" der Wahlberechtigten beträgt."
 msgstr ""
 
-#: ../../source/index.rst:215 cc6f1604b2724015931c9bd4f4e50dcb
+#: ../../source/index.rst:221 7867a8761d25462890768ac3f2b8d9c4
 msgid ""
 "Die jeweils amtierenden Vorstandsmitglieder bleiben nach Ablauf ihrer "
 "Amtszeit so lange im Amt, bis ihre Nachfolger gewählt sind."
 msgstr ""
 
-#: ../../source/index.rst:217 718b2b2daf314cbe84fe1dcb77f8ad01
+#: ../../source/index.rst:223 9c4ec2a0d7d84521abbb5c2395e8c21c
 msgid ""
 "Scheidet ein Vorstandsmitglied vor Ablauf der Amtszeit aus, können die "
 "verbliebenen Vorstandsmitglieder bis zur nächsten Mitgliederversammlung "
@@ -496,23 +512,24 @@ msgid ""
 "Vorstandsmitglieder kooptiert werden."
 msgstr ""
 
-#: ../../source/index.rst:222 a0c2d880e0fb4402b2077b9fcd208142
+#: ../../source/index.rst:228 63435e2e6a1b430898884bde866115c4
 msgid "(5) Vergütung"
 msgstr ""
 
-#: ../../source/index.rst:223 d751f715327b4b00ac595f74e80533bb
+#: ../../source/index.rst:229 acbe6ee8183d436fb224fa21976bf5db
 msgid ""
 "Mitglieder des Vorstands können darüber hinaus für ihre Tätigkeit eine "
 "angemessene Vergütung erhalten. Die Vergütung für den Zeitaufwand bedarf "
 "dem Grunde und der Höhe nach der vorherigen Beschlussfassung der "
-"Mitgliederversammlung."
+"Mitgliederversammlung. Ausnahmen bestehen für die Ehrenamtspauschale und "
+"die Übungsleiterpauschale über die der Vorstand selbst entscheidet."
 msgstr ""
 
-#: ../../source/index.rst:227 4424edea482347b992d2578bc9d72af3
+#: ../../source/index.rst:234 1782803dd849463cac993836d9bc60e0
 msgid "(6) Beschlussfassung"
 msgstr ""
 
-#: ../../source/index.rst:228 f934a5eaaaf2417497451f2f25afc54a
+#: ../../source/index.rst:235 197b8861f3aa4444833d668318a6fc4c
 msgid ""
 "Der Vorstand fasst seine Beschlüsse in Vorstandssitzungen, die von dem 1."
 " Vorsitzenden, bei dessen Verhinderung von einem der Stellvertreter, in "
@@ -520,7 +537,7 @@ msgid ""
 "einer Woche einzuhalten."
 msgstr ""
 
-#: ../../source/index.rst:231 7016890661794aaeb633bc728193682c
+#: ../../source/index.rst:238 0eb516856a7440a1bcdad9b255383b8a
 msgid ""
 "Die Vorstandssitzungen können als virtuelles Treffen abgehalten werden. "
 "Das virtuelle Vorstandtreffen erfolgt innerhalb der Overte Software oder "
@@ -528,7 +545,7 @@ msgid ""
 "Telefonkonferenz. Im Übrigen gelten dieselben Regelungen."
 msgstr ""
 
-#: ../../source/index.rst:234 9ab6e1a87bcc4a5bb053ba1147df6f00
+#: ../../source/index.rst:241 24714a29c33b421e9c92af59dfa6fb5d
 msgid ""
 "Der Vorstand ist beschlussfähig, wenn mindestens drei "
 "Vorstandsmitglieder, darunter der 1. Vorsitzende oder einer seiner "
@@ -537,11 +554,11 @@ msgid ""
 "entscheidet die Stimme des 1. Vorsitzenden."
 msgstr ""
 
-#: ../../source/index.rst:239 bf76d504289d4727b88efb195e841fd2
+#: ../../source/index.rst:246 cc3b480d5a1b4e26bbc00342d21b31f7
 msgid "(7) Haftungsbeschränkung"
 msgstr ""
 
-#: ../../source/index.rst:240 dad6d652b0b047cd802f714bca8e7939
+#: ../../source/index.rst:247 5dd3141e3cb04b15be99bb2dbae05508
 msgid ""
 "Die Vorstandsmitglieder haften dem Verein gegenüber nur für vorsätzliches"
 " oder grob fahrlässiges Verhalten. Werden Vorstandsmitglieder aufgrund "
@@ -551,11 +568,11 @@ msgid ""
 "handelte."
 msgstr ""
 
-#: ../../source/index.rst:247 f5e45342675b47028f96df273123bb7a
+#: ../../source/index.rst:254 899c6a29697b4430855cca42acc3aa56
 msgid "§ 7 Kassenprüfung"
 msgstr ""
 
-#: ../../source/index.rst:249 54b7e0863878451281c648a9fb1cbec6
+#: ../../source/index.rst:256 09e48add1b03433e956ad64db1be527e
 msgid ""
 "Die Mitgliederversammlung wählt für die Dauer von einem Jahr eine Person "
 "zu Kassenprüfer. Dieser darf nicht Vorstandsmitglied sein. Wiederwahl ist"
@@ -563,14 +580,14 @@ msgid ""
 "bis zur nächsten Mitgliederversammlung ausgesetzt."
 msgstr ""
 
-#: ../../source/index.rst:252 e886317a02bb402198aa8142110ee3fc
+#: ../../source/index.rst:259 f41241115e4c43aead9fae06de772140
 msgid ""
 "Der Kassenprüfer hat die Kasse des Vereins einschließlich der Bücher und "
 "Belege mindestens einmal im Geschäftsjahr sachlich und rechnerisch zu "
 "prüfen und dem Vorstand jeweils schriftlich Bericht zu erstatten."
 msgstr ""
 
-#: ../../source/index.rst:255 9b7e9acc63794a4a8414d9da685f8a94
+#: ../../source/index.rst:262 413bdcae302d466daa7710f4f86cade7
 msgid ""
 "Der Kassenprüfer erstattet der Mitgliederversammlung einen "
 "Prüfungsbericht und beantragt bei ordnungsgemäßer Führung der "
@@ -578,36 +595,36 @@ msgid ""
 "Vorstandsmitglieder."
 msgstr ""
 
-#: ../../source/index.rst:258 d46abd398e33455d931c649fa8b36647
+#: ../../source/index.rst:265 4145f2ebd31f45fbbe57685d37abc5ca
 msgid ""
 "Der Kassenprüfer nimmt seine Aufgaben gewissenhaft und unparteiisch wahr "
 "und ist zur Verschwiegenheit verpflichtet."
 msgstr ""
 
-#: ../../source/index.rst:260 80d6fcc2d8aa4d7c873dedf7c6308322
+#: ../../source/index.rst:267 47388b799ee742d1a576a04538483943
 msgid ""
 "Der Vorstand ist verpflichtet, dem Kassenprüfer die zur Prüfung "
 "erforderlichen Unterlagen zugänglich zu machen und die erforderlichen "
 "Auskünfte zu erteilen."
 msgstr ""
 
-#: ../../source/index.rst:265 f0fc4d85ba81470099c0a19b66cba434
+#: ../../source/index.rst:272 0cfa78cb2e8e4a67ba96af2cffe4e50e
 msgid "§ 8 Ordentliche Mitgliederversammlung"
 msgstr ""
 
-#: ../../source/index.rst:268 34a5a95734454d518a0bcdafcbc790bb
+#: ../../source/index.rst:275 cf02c15481a74eb98fd7a0bd33f039a4
 msgid "(1) Häufigkeit"
 msgstr ""
 
-#: ../../source/index.rst:269 7a37731a35fc4e0c9d640e934302a1c0
+#: ../../source/index.rst:276 c4d70a21ef0c4e7e863d4cb88a9db1e3
 msgid "Die Mitgliederversammlung findet mindestens einmal jährlich statt."
 msgstr ""
 
-#: ../../source/index.rst:272 95a16e89df054d048741e9e5c065bc74
+#: ../../source/index.rst:279 2925a6c33b5f41528ebb2839a4dc8418
 msgid "(2) Präsenzversammlung und virtuelle Mitgliederversammlung"
 msgstr ""
 
-#: ../../source/index.rst:273 f1a5eb1f80294a5482e41096f564338a
+#: ../../source/index.rst:280 c5ce471695bd4709a047941be55aec3f
 msgid ""
 "Die Mitgliederversammlung kann als Präsenzversammlung oder als virtuelle "
 "Mitgliederversammlung abgehalten werden. Zur Präsenzversammlung treffen "
@@ -617,7 +634,7 @@ msgid ""
 "Telefonkonferenz."
 msgstr ""
 
-#: ../../source/index.rst:278 78b77a98ba914dceafd51b7ed5a1d1cb
+#: ../../source/index.rst:285 1f7ad109d5974c088ba952fdf3e5edab
 msgid ""
 "Eine Kombination von Präsenzversammlung und virtueller "
 "Mitgliederversammlung ist möglich, indem den Mitglieder die Möglichkeit "
@@ -625,7 +642,7 @@ msgid ""
 "Telefonkonferenz teilzunehmen."
 msgstr ""
 
-#: ../../source/index.rst:281 05ce887478fd4d7a961e027ee7ca7364
+#: ../../source/index.rst:288 92e0d0309aab4911a6d353952368677c
 msgid ""
 "Der Vorstand entscheidet über die Form der Mitgliederversammlung und "
 "teilt diese in der Einladung zur Mitgliederversammlung mit. Lädt der "
@@ -635,11 +652,11 @@ msgid ""
 "Telefonkonferenz mit."
 msgstr ""
 
-#: ../../source/index.rst:286 6d85a88434c3491a9d2998a3d154fc95
+#: ../../source/index.rst:293 ce9a9e38b8f84d068851a6ee681cbcbe
 msgid "(3) Einberufung und Tagesordnung"
 msgstr ""
 
-#: ../../source/index.rst:287 7be3ea014f9f4f7292a29bbc9701c9aa
+#: ../../source/index.rst:294 37f2277fe2b6402e998412a24145383c
 msgid ""
 "Die Einberufung der Mitgliederversammlung erfolgt schriftlich oder per "
 "E-Mail durch den Vorstand unter Angabe der Tagesordnung mit einer "
@@ -649,7 +666,7 @@ msgid ""
 "gegebene Adresse gerichtet ist."
 msgstr ""
 
-#: ../../source/index.rst:292 0487092ff9e44f1a9633769b25b82ba2
+#: ../../source/index.rst:299 3df904c71649401d851c12f00e4fcfe8
 msgid ""
 "Anträge zur Ergänzung der Tagesordnung können von jedem Mitglied "
 "eingebracht werden. Sie müssen eine Woche vor der Versammlung dem "
@@ -658,52 +675,52 @@ msgid ""
 " geben."
 msgstr ""
 
-#: ../../source/index.rst:297 a38bf56121934341bfeffc8819ee931a
+#: ../../source/index.rst:304 01d932dc1dd84532a812621346c6e248
 msgid "(4) Beschlussfähigkeit"
 msgstr ""
 
-#: ../../source/index.rst:298 9dc467b43ff74bd8b1e18c7f26fc688d
+#: ../../source/index.rst:305 b522914cb0674330ae3b6bdce8c8f722
 msgid ""
 "Die Mitgliederversammlung ist unabhängig von der Anzahl der erschienenen "
 "Mitglieder beschlussfähig."
 msgstr ""
 
-#: ../../source/index.rst:301 c84028bf3420418badddc7adf2952f55
+#: ../../source/index.rst:308 6f700027f1b94a46a730cc3aafb6be0f
 msgid "(5) Beschlussfassung"
 msgstr ""
 
-#: ../../source/index.rst:302 b330cbc8a2d344fdb6c6aedd43f41c15
+#: ../../source/index.rst:309 7c7c6a9179174a9c91fdd82ee656bae2
 msgid ""
 "Die Beschlüsse werden mit einfacher Mehrheit der abgegebenen Stimmen "
 "gefasst; bei Stimmengleichheit entscheidet der 1. Vorsitzende. "
 "Stimmenthaltungen gelten als nicht abgegebene Stimmen."
 msgstr ""
 
-#: ../../source/index.rst:305 d7edc38d7d7a434cbb02b3d7384d0c1f
+#: ../../source/index.rst:312 f6c81422f8974e7e8915fad9fee8d2ff
 msgid ""
 "Zur Änderung der Satzung und zur Auflösung des Vereins ist eine Mehrheit "
 "von 2/3 der abgegebenen Stimmen erforderlich."
 msgstr ""
 
-#: ../../source/index.rst:307 38f99be26a914a69bc8066ac5d0dcd44
+#: ../../source/index.rst:314 93a8dc283a3640708fcde2d2c0c85129
 msgid ""
 "Jedes Mitglied hat eine Stimme. Das Stimmrecht kann nur persönlich oder "
 "für ein Mitglied unter Vorlage einer schriftlichen Vollmacht ausgeübt "
 "werden."
 msgstr ""
 
-#: ../../source/index.rst:310 dc2bd9f14efa4c27906e94ec755f0c11
+#: ../../source/index.rst:317 700a1df205c0448ca0a4c1559b834303
 msgid ""
 "Über die Beschlüsse der Mitgliederversammlung ist ein Protokoll "
 "aufzunehmen, das vom jeweiligen Versammlungsleiter und dem "
 "Protokollführer zu unterzeichnen ist."
 msgstr ""
 
-#: ../../source/index.rst:314 550af93ca6b94d3eb7f529bdde084b27
+#: ../../source/index.rst:321 a8c35f41c2224681a0ecba672f6da5ee
 msgid "(6) Wahlen"
 msgstr ""
 
-#: ../../source/index.rst:315 6ed1ea590585466c8f3e65c4d5eb65db
+#: ../../source/index.rst:322 69cd2bc6cdd14ac4984f3542a2ae9dcd
 msgid ""
 "Für Wahlen gilt Folgendes: Hat im ersten Wahlgang kein Kandidat die "
 "Mehrheit der abgegebenen gültigen Stimmen erreicht, findet eine Stichwahl"
@@ -711,49 +728,49 @@ msgid ""
 "erreicht haben."
 msgstr ""
 
-#: ../../source/index.rst:319 2695e245937040a5afecf42f488bedef
+#: ../../source/index.rst:326 4fcc83909c7341ea8691ffbd9aebf590
 msgid "(7) Aufgabenbereiche"
 msgstr ""
 
-#: ../../source/index.rst:320 ff3b546ba3f84098a8fb960b50325261
+#: ../../source/index.rst:327 1cd9c9f87e4a4158b33d76b1a6dfb3de
 msgid "Die Mitgliederversammlung ist zuständig für:"
 msgstr ""
 
-#: ../../source/index.rst:322 bd43615edeea451995b2d435616467c8
+#: ../../source/index.rst:329 fb852819b09b4688aee6f8d8dfe77a5b
 msgid "die Wahl und Abberufung der Vorstandsmitglieder;"
 msgstr ""
 
-#: ../../source/index.rst:323 80096c89fc194b72b9aa649c73cb125a
+#: ../../source/index.rst:330 4c74a03880f64a829f6a47ebfc98df38
 msgid "die Wahl der Kassenprüfer;"
 msgstr ""
 
-#: ../../source/index.rst:324 4a09b0f03dda46f6a1f7f21b86506ea3
+#: ../../source/index.rst:331 275a28f413b047a58ea466fe722217c8
 msgid ""
 "die Genehmigung des vom Vorstand aufgestellten Haushaltsplans für das "
 "nächste Geschäftsjahr;"
 msgstr ""
 
-#: ../../source/index.rst:325 6aeb0ac09fa5446595c7dcd0ae54e16f
+#: ../../source/index.rst:332 9251891ad4614994806488642308dd2d
 msgid "die Entgegennahme des Jahresberichts und die Entlastung des Vorstands;"
 msgstr ""
 
-#: ../../source/index.rst:326 2421af4e6eec4a138d8524c85c740b9a
+#: ../../source/index.rst:333 120509b5fd9b40148dcf81624a14e103
 msgid ""
 "die Festsetzung der Höhe und der Fälligkeit des Jahresbeitrages "
 "(eventuell Auslagerung in Gebührenordnung)"
 msgstr ""
 
-#: ../../source/index.rst:327 04ae392f117043f89e0cb26d42a33980
+#: ../../source/index.rst:334 bb0a134a7dff49a293ab0f32b740d46b
 msgid ""
 "die Beschlussfassung über Satzungsänderungen und die Auflösung des "
 "Vereins."
 msgstr ""
 
-#: ../../source/index.rst:331 feeac23deb234e42bff872b382c61fff
+#: ../../source/index.rst:338 9cfa13b45e2d4b3d851f43cdcbd09686
 msgid "(8) Versammlungsleitung"
 msgstr ""
 
-#: ../../source/index.rst:332 28b3947c418a4388adfc6ca3039eddbc
+#: ../../source/index.rst:339 5e91bd75e184476380438871fd4dce1c
 msgid ""
 "Die Mitgliederversammlung wird von dem 1. Vorsitzenden des Vorstandes, "
 "bei dessen Verhinderung von seinem Stellvertreter oder dem Schatzmeister "
@@ -762,22 +779,22 @@ msgid ""
 "Der Versammlungsleiter bestimmt einen Protokollführer."
 msgstr ""
 
-#: ../../source/index.rst:339 f7cd5c2fbebf4746ae3bba917fc14361
+#: ../../source/index.rst:346 dd564462fb14416b9ade6b1d2b2d938a
 msgid "§ 9 Außerordentliche Mitgliederversammlung"
 msgstr ""
 
-#: ../../source/index.rst:340 d7ced7b8476e4d80979417a055b4c6e7
+#: ../../source/index.rst:347 89d2940bed6d4e1482e9411995422026
 msgid ""
 "Eine außerordentliche Mitgliederversammlung findet statt, wenn das "
 "Interesse des Vereins es erfordert oder wenn 1/5 der Mitglieder es "
 "schriftlich unter Angabe der Gründe beim Vorstand beantragt."
 msgstr ""
 
-#: ../../source/index.rst:345 34d27a9c707841c497029ef156b04cc3
+#: ../../source/index.rst:352 597ef0715c38465b92181cc170832765
 msgid "§ 10 Auflösung des Vereins"
 msgstr ""
 
-#: ../../source/index.rst:346 940fce93cd8c4a068c3d9f0d3812cb55
+#: ../../source/index.rst:353 493817f6006c420682f272418ab4d489
 msgid ""
 "Bei Auflösung oder Aufhebung des Vereins oder bei Wegfall "
 "steuerbegünstigter Zwecke fällt das Vermögen des Vereins an die K Desktop"
@@ -785,7 +802,36 @@ msgid ""
 "gemeinnützige, mildtätige oder kirchliche Zwecke zu verwenden hat."
 msgstr ""
 
-#: ../../source/index.rst:352 ec4af948cfd2417cb5ed4e7ef62ba15a
-msgid "Zuletzt geändert von der Mitgliederversammlung am 17. September 2022."
+#: ../../source/index.rst:359 60527d30a9354916843de301858ef1cc
+msgid "Zuletzt geändert von der Mitgliederversammlung am 6. Dezember 2025."
 msgstr ""
+
+#~ msgid ""
+#~ "Die Vorstandsmitglieder werden von der "
+#~ "Mitgliederversammlung für die Dauer von "
+#~ "einem Jahr gewählt. Wählbar sind nur "
+#~ "Vereinsmitglieder. Wiederwahl ist möglich. Die"
+#~ " Vorstandsmitglieder werden von der "
+#~ "Mitgliederversammlung pro zu besetzendem Sitz"
+#~ " im gesonderten Wahlgang bestimmt. In "
+#~ "jedem Wahlgang geben die Mitglieder eine"
+#~ " Stimme pro Kandidaten ab. Ist die"
+#~ " minimale Anzahl an Vorstandsmitgliedern "
+#~ "gewählt, kann in jedem folgenden "
+#~ "Wahlgang auch dafür gestimmt werden das"
+#~ " der Sitz frei bleibt."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Mitglieder des Vorstands können darüber "
+#~ "hinaus für ihre Tätigkeit eine "
+#~ "angemessene Vergütung erhalten. Die Vergütung"
+#~ " für den Zeitaufwand bedarf dem "
+#~ "Grunde und der Höhe nach der "
+#~ "vorherigen Beschlussfassung der "
+#~ "Mitgliederversammlung."
+#~ msgstr ""
+
+#~ msgid "Zuletzt geändert von der Mitgliederversammlung am 17. September 2022."
+#~ msgstr ""
 
