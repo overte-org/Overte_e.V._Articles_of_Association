@@ -120,7 +120,7 @@ Mitglieder bezahlen einen Jahresbeitrag. Über die Höhe und Fälligkeit des Bei
 
 (3.1) Nichtzahlung von Beiträgen
 --------------------------------
-Bei Beitragsrückstand ruhen die Rechte eines Mitgliedes bis der Rückstand beglichen wurde.
+Bei Beitragsrückstand ruhen die Rechte eines Mitgliedes bis der Rückstand für das laufende Jahr beglichen wurde.
 Rückständige Beiträge werden nicht eingetrieben.
 
 
@@ -216,6 +216,7 @@ Die Vorstandsmitglieder werden von der Mitgliederversammlung für die Dauer von 
 nur Vereinsmitglieder. Wiederwahl ist möglich. Die Vorstandsmitglieder werden von der Mitgliederversammlung pro zu besetzendem Sitz
 im gesonderten Wahlgang bestimmt. Das genutzte Wahlverfahren wird auch als Zustimmungswahl bezeichnet: In jedem Wahlgang geben die Mitglieder eine Stimme pro Kandidaten ab.
 Ist die minimale Anzahl an Vorstandsmitgliedern gewählt, kann in jedem folgenden Wahlgang auch dafür gestimmt werden das der Sitz frei bleibt.
+Bei Stimmengleichheit werden alle betroffenen Kandidaten gewählt, sofern ihre Anzahl höchstens der Zahl der noch verfügbaren Sitze im Vorstand entspricht und die Zahl der Stimmen mindestens 75 % der Zahl der Wahlberechtigten beträgt.
 
 Die jeweils amtierenden Vorstandsmitglieder bleiben nach Ablauf ihrer Amtszeit so lange im Amt, bis ihre Nachfolger gewählt sind.
 
